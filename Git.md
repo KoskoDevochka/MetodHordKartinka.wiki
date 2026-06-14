@@ -11,7 +11,8 @@
 - `.gitignore` — исключения из Git
 
 ### Визуализация структуры
-![Структура репозитория](images/git-structure.png)
+<img width="1060" height="609" alt="image" src="https://github.com/user-attachments/assets/031cd230-baf3-47dc-8bd2-e67673672031" />
+
 
 ## Основные ветки
 
