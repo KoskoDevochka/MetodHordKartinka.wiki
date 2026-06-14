@@ -9,5 +9,5 @@
 ## Use-case диаграмма
 ![Use Case](images/usecase.png)
 
-## Use-case диаграмма
+## Стратегия тестирования+TextCase
 https://docs.google.com/spreadsheets/d/1Q8JQJ66cJ4LwryyMu4C3_OLmzG0B_aGQHg2NLpcYIyo/edit?gid=1360390923#gid=1360390923
